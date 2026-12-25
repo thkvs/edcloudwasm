@@ -1,4 +1,4 @@
-name = "cfEdWasm"
+name = "cfedwasm1345695"
 main = "_worker.js"  # 你的 JS 逻辑代码
 compatibility_date = "2026-2-26"
 keep_vars = true
